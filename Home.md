@@ -9,4 +9,4 @@ It was first called AnimalGenuis.com, and later became Zonimo.
 
 It is built entirely from PHP and a little CSS, HTML, and JavaScript.
 
-![picture 1](Zonimo1.jpg) 
+![picture 1](zonimo1.PNG) 
