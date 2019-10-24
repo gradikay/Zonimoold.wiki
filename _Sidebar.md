@@ -1,3 +1,6 @@
-# The power behind Zonimo
-## As you can see from the screenshot below, the power of the platform was the model's files.
-![PHP file](https://github.com/gradikay/Zonimoold/blob/master/zonimo400.PNG)
+# Zonimo's logo
+I had made this logo to look a bit like an ant and it a combination of two lowercase "g"
+
+***
+
+![PHP file](https://github.com/gradikay/Zonimoold/blob/master/animalgenuiswatermarksmall.gif)
